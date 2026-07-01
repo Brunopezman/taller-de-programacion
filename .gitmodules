@@ -1,0 +1,12 @@
+[submodule "onboarding"]
+	path = onboarding
+	url = git@github.com:Taller-de-Programacion-TPs/onboarding-2026c1-Brunopezman.git
+[submodule "sockets"]
+	path = sockets
+	url = git@github.com:Taller-de-Programacion-TPs/sockets-2026c1-Brunopezman.git
+[submodule "threads"]
+	path = threads
+	url = git@github.com:Taller-de-Programacion-TPs/threads-2026c1-Brunopezman.git
+[submodule "Argentum-Online"]
+	path = Argentum-Online
+	url = git@github.com:aylenbartomeo/ArgentumOnline-Taller.git
